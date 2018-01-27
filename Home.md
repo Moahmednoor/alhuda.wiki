@@ -1,0 +1,81 @@
+//**Welcome to the alhuda wiki!//**
+
+<LinearLayout
+   xmlns:android="http://schemas.android.com/apk/res/android"
+   android:orientation="vertical"
+   android:layout_width="wrap_content"
+   android:layout_height="wrap_content">
+   <TextView
+       android:layout_width="wrap_content"
+       android:layout_height="wrap_content"
+       android:padding="16dp"
+       android:text="quantity"
+       android:textSize="16sp"
+       android:textAllCaps="true"
+       android:textColor="#000000"
+       />
+<LinearLayout
+   xmlns:android="http://schemas.android.com/apk/res/android"
+   android:orientation="horizontal"
+   android:layout_width="wrap_content"
+   android:layout_height="wrap_content">
+   <Button
+       android:layout_width="48dp"
+       android:layout_height="48dp"
+       android:padding="16dp"
+       android:text="-"
+       android:textColor="#000000"
+       android:textSize="16sp"
+       android:layout_marginLeft="16dp"
+       android:autoLink="all"
+       android:onClick="decrement"
+       />
+<TextView
+       android:id="@+id/quantity_text_view"
+       android:layout_width="wrap_content"
+       android:layout_height="wrap_content"
+       android:padding="16dp"
+       android:text="0"
+       android:textColor="#000000"
+       android:textSize="16sp"
+       />
+   <Button
+       android:layout_width="48dp"
+       android:layout_height="48dp"
+       android:text="+"
+       android:textSize="16sp"
+       android:textColor="#000000"
+       android:padding="16dp"
+       android:autoLink="all"
+       android:onClick="increment"
+       />
+</LinearLayout>
+   <TextView
+       android:layout_width="wrap_content"
+       android:layout_height="wrap_content"
+       android:padding="16dp"
+       android:text="price"
+       android:textSize="16sp"
+       android:textAllCaps="true"
+       android:textColor="#000000"
+       />
+   <TextView
+       android:id="@+id/price_text_view"
+       android:layout_width="wrap_content"
+       android:layout_height="wrap_content"
+       android:padding="16dp"
+       android:text="$0"
+       android:textColor="#000000"
+       android:textSize="16sp"
+       />
+   <Button
+       android:id="@+id/button_id"
+       android:layout_height="wrap_content"
+       android:layout_width="wrap_content"
+       android:text="order"
+       android:textAllCaps="true"
+       android:autoLink="all"
+       android:onClick="submitOrder"
+       />
+</LinearLayout>
+## # ### # 
