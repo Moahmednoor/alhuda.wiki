@@ -1,4 +1,4 @@
-//**Welcome to the alhuda wiki!//**
+/**Welcome to the alhuda wiki!/**
 
 <LinearLayout
    xmlns:android="http://schemas.android.com/apk/res/android"
